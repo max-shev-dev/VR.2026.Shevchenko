@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Works/">
+    <Project Path="Works/Work1.1_DiagnosticScene/Work1.1_DiagnosticScene.csproj" />
+    <Project Path="Works/Work4.2_DiamondSquare/Work4.2_DiamondSquare.csproj" />
+  </Folder>
+</Solution>
