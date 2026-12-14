@@ -18,6 +18,7 @@
 ```bat
 dotnet build PVR.slnx -c Release
 dotnet run --project Works\Work1.1_DiagnosticScene
+dotnet run --project Works\Work4.2_DiamondSquare
 ```
 
 Пакет `K603.OpenGL` підключається з локального джерела `Package/` (файл `nuget.config`).
